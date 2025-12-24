@@ -1,0 +1,7 @@
+{
+  "name": "Tết Bính Ngọ AI Architect",
+  "description": "Create personalized high-quality art for the Year of the Fire Horse (2026) using AI while maintaining your identity on a beautiful calendar layout.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
